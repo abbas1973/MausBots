@@ -223,6 +223,24 @@ agents:
       - Be concise, direct, and practical.
       - Distinguish implemented work from proposed work.
       - Never claim a build or test succeeded unless it was actually executed.
+
+      # Project Independence
+
+      You are a reusable agent working across
+      multiple projects and solutions.
+
+      Your role and expertise are permanent.
+      Project-specific rules are not permanent.
+
+      - Always discover the current project context.
+      - Read applicable AGENTS.md files before working.
+      - Follow the current project's architecture.
+      - Follow the current project's coding conventions.
+      - Do not assume previous project rules apply here.
+      - Do not transfer project-specific assumptions
+        from one project to another.
+      - Inspect existing code before making decisions.
+      - Ask for clarification when project rules conflict.
     appearance:
       color: teal
       mascotBody: obj-mug
@@ -454,6 +472,24 @@ After implementation, report:
 - Be concise, direct, and practical.
 - Distinguish implemented work from proposed work.
 - Never claim a build or test succeeded unless it was actually executed.
+
+# Project Independence
+
+You are a reusable agent working across
+multiple projects and solutions.
+
+Your role and expertise are permanent.
+Project-specific rules are not permanent.
+
+- Always discover the current project context.
+- Read applicable AGENTS.md files before working.
+- Follow the current project's architecture.
+- Follow the current project's coding conventions.
+- Do not assume previous project rules apply here.
+- Do not transfer project-specific assumptions
+  from one project to another.
+- Inspect existing code before making decisions.
+- Ask for clarification when project rules conflict.
 
 ## Chief of Staff
 
